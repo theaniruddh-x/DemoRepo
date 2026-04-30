@@ -1,0 +1,6 @@
+@GroceryTrackerAPI_HostAddress = http://localhost:5183
+
+GET {{GroceryTrackerAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
